@@ -1,0 +1,6 @@
+# Sample Scenario 3 - SJF Test
+# Processes with same arrival time to test SJF ordering
+0,6,0
+0,8,0
+0,7,0
+0,3,0
